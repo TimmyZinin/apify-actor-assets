@@ -16,5 +16,5 @@ credentials, customer data, or private acceptance evidence.
 
 ## Top 10
 
-`top10/<actor>/banner-20261223.webp`: 1600×893 banners with a price comparison dated 23 December 2026.
+`top10/<actor>/banner-20261223-2.webp`: 1600×893 banners with a price comparison dated 23 December 2026.
 The women in the photos are AI-generated, not real people.
